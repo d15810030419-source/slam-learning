@@ -1,2 +1,2 @@
-hello slam
+hello slam nav
 add nav2 config
